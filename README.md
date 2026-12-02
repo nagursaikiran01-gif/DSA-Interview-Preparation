@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0560-subarray-sum-equals-k) |
 ## Linked List
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0392-is-subsequence) |
 ## Sorting
 |  |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0912-sort-an-array) |
 ## Quickselect
 |  |
@@ -288,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/nagursaikiran01-gif/DSA-Interview-Preparation/tree/master/0387-first-unique-character-in-a-string) |
 ## Greedy
 |  |
 | ------- |
